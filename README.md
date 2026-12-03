@@ -21,3 +21,5 @@ With composer
 
 ## Usage ##
 Just activate this extension in the appropriate siteaccesses (the public ones).
+
+**Official status:** Officially Approved for Exponential 6.

@@ -1,7 +1,7 @@
 
 {
     "name": "killerwolf/ezpublish-newrelic",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "description": "track web transaction",
     "homepage":"https://github.com/killerwolf/ezpublish-newrelic",
     "require": {
@@ -22,5 +22,8 @@
             "homepage": "http://www.h4md1.fr",
             "role": "Developer"
         }
-    ]
+    ],
+    "extra": {
+        "exponential": { "status": "approved" }
+    }
 }
