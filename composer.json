@@ -1,8 +1,9 @@
 
 {
-    "name": "killerwolf/ezpublish-newrelic",
+    "name": "se7enxweb/ezpublish-newrelic",
     "type": "exponential-extension",
     "description": "track web transaction",
+    "license": "Hamdi",
     "homepage":"https://github.com/killerwolf/ezpublish-newrelic",
     "require": {
         "php": ">=5.3.0"

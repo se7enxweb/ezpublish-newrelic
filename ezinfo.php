@@ -11,7 +11,7 @@ class ezpublishnewrelicInfo
     public static function info()
     {
         return array( 'Name' => "ezpublish-newrelic",
-                      'Version' => "1.0.2",
+                      'Version' => "1.0.3",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) Opencontent; Copyright (C) 2026 7x",
                       'License' => "as stated by the original authors",
